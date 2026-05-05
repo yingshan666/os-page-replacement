@@ -1,0 +1,16 @@
+sequence_type,seq_ratio,sequence_label,algorithm,avg_page_fault_rate,avg_hit_rate
+locality,25,局部性序列-25%顺序,FIFO,0.363901,0.636099
+locality,25,局部性序列-25%顺序,LRU,0.367457,0.632543
+locality,25,局部性序列-25%顺序,OPT,0.231789,0.768211
+locality,50,局部性序列-50%顺序,FIFO,0.269720,0.730280
+locality,50,局部性序列-50%顺序,LRU,0.271767,0.728233
+locality,50,局部性序列-50%顺序,OPT,0.178125,0.821875
+locality,75,局部性序列-75%顺序,FIFO,0.150431,0.849569
+locality,75,局部性序列-75%顺序,LRU,0.147091,0.852909
+locality,75,局部性序列-75%顺序,OPT,0.110668,0.889332
+loop,0,循环序列,FIFO,0.024353,0.975647
+loop,0,循环序列,LRU,0.024353,0.975647
+loop,0,循环序列,OPT,0.020366,0.979634
+random,0,随机序列,FIFO,0.483944,0.516056
+random,0,随机序列,LRU,0.492672,0.507328
+random,0,随机序列,OPT,0.299353,0.700647
